@@ -4,15 +4,14 @@ class Solution:
         Do not return anything, modify nums in-place instead.
         """
         n=len(nums)
-        #k might be more than n. So k%=n
         k%=n
-        #Reverse the whole list
+        #Do whole list reverse
+        #0---(k-1)th index elements to be reversed
+        #k---(n-1)th index elements to be reversed
         nums.reverse()
-        #Reverse from 0 to (k-1) th index elements
-        nums[:k]=reversed(nums[:k])
-        #Reverse from k to n-1 th index elements
-        nums[k:]=reversed(nums[k:])
-        
+        nums[ :k]=reversed(nums[ :k])
+        nums[k: ]=reversed(nums[k: ])
+
         
 
 # Synced seamlessly with LeetHub Pro
