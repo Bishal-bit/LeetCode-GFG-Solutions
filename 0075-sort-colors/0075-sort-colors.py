@@ -1,5 +1,5 @@
 class Solution:
-    def sortColors(self, nums: List[int]) -> None:
+    def sortColors(self, nums: list[int]) -> None:
         """
         Do not return anything, modify nums in-place instead.
         """
@@ -10,7 +10,7 @@ class Solution:
             #If nums[mid]==0 then swap nums[left], nums[mid]
             #Increment left, mid
             if nums[mid]==0 :
-                nums[left], nums[mid]=nums[mid], nums[left]
+                nums[left], nums[mid]= nums[mid], nums[left]
                 left+=1
                 mid+=1
             #If nums[mid]==1 increment mid
@@ -18,8 +18,10 @@ class Solution:
             #Else i.e. nums[mid]==2 then swap nums[mid],nums[right]
             #Decrement right
             else :
-                nums[mid], nums[right]=nums[right], nums[mid]
+                nums[mid], nums[right]= nums[right], nums[mid]
                 right-=1
+        
+        
 
 # Synced seamlessly with LeetHub Pro
 # Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
