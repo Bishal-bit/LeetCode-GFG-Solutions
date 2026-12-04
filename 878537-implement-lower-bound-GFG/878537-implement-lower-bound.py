@@ -2,17 +2,15 @@ class Solution:
     def lowerBound(self, arr, target):
         # code here
         n=len(arr)
-        low, high=0, n-1
-        #Initialize ans as n in case no element is greater than target
-        ans=n
-        while low<=high :
+        low, high= 0, n-1
+        ans=n       #Initialize ans as n in case no element is greater than target
+        while low<= high :
             #Calculate mid
             mid=low+ (high-low)//2
-            #If arr[mid]>=target then update ans as mid and check the left portion by high=mid-1
-            if arr[mid]>=target :
+            #If target<= arr[mid] then update ans as mid and check the left portion by high=mid-1
+            if target<= arr[mid] :
                 ans=mid
                 high=mid-1
-            #Else update low as mid+1
             else :
                 low=mid+1
         return ans
